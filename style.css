@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-color: #fafaf9;
+  display: flex;
+  justify-content: center;
+  font-family: "Sora", sans-serif;
+}
+h1,
+h4 {
+  color: #18181b;
+}
+p {
+  color: #52525a;
+}
+.left-container h1 {
+  margin-top: 1rem;
+}
+.left-container p {
+  font-size: 1.25rem;
+  line-height: 1.75;
+  margin-top: 0.75rem;
+  margin-bottom: 2rem;
+}
+.right-container p {
+  line-height: 1.75;
+}
+.right-container h4 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+.main-container {
+  display: flex;
+  width: 100%;
+  max-width: 1136px;
+  margin-top: 10.125rem;
+  column-gap: 1rem;
+}
+.left-container {
+  width: 50%;
+}
+.gstar{
+    font-size: 22px;
+    text-align: center;
+}
+.star-container {
+  background-color: #F5C044;
+  border-radius: 50%;
+  height: 2.75rem;
+  width: 2.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.checklist-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.75rem;
+}
+.list-item {
+  display: flex;
+  column-gap: 0.5rem;
+  align-items: center;
+}
+.star-container img {
+}
+.text {
+  font-size: 0.875rem;
+  color: #52525a;
+}
+.right-container {
+  margin-top: 1.75rem;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+}
+.images-container {
+  display: flex;
+  column-gap: 1.25rem;
+}
+.card-container {
+  background-color: #ffffff;
+  padding: 1.75rem 2.5rem;
+  max-width: 22.5rem;
+  box-shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.05);
+}
+.card-container:first-child {
+  align-self: flex-end;
+}
+
+@media only screen and (max-width: 1024px) {
+  body {
+    height: 100%;
+  }
+  .main-container {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0;
+    justify-items: center;
+    margin: 2rem;
+  }
+  .left-container {
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 640px) {
+  .main-container {
+    margin: 2rem 0.75rem;
+  }
+  .right-container {
+    width: 100%;
+  }
+  .card-container:first-child {
+    align-self: flex-start;
+  }
+  .card-container{
+    width: 100%;
+    max-width: 100%;
+  }
+}
